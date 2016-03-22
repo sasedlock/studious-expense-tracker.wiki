@@ -9,3 +9,14 @@ This involved a few steps:
 1. Creating a copy of the DB on my local host
 2. Filling it will some initial data
 3. Adding an App.config file to my integration test project
+
+## Modifying The Way I Added HTTP Response Headers
+In the process of running my first test, I noticed that the method below threw an exception stating "This operation requires IIS integrated pipeline mode"
+    HttpContext.Current.Response.Headers.Add("X-Pagination",
+                        Newtonsoft.Json.JsonConvert.SerializeObject(paginationHeader));
+
+## Establishing an HTTP Server and Client
+
+## Updating The Way I Configure My Controller Routes
+
+## Faking an HTTP Context
