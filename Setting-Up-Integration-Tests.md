@@ -12,8 +12,11 @@ This involved a few steps:
 
 ## Modifying The Way I Added HTTP Response Headers
 In the process of running my first test, I noticed that the method below threw an exception stating "This operation requires IIS integrated pipeline mode"
+    
     HttpContext.Current.Response.Headers.Add("X-Pagination",
                         Newtonsoft.Json.JsonConvert.SerializeObject(paginationHeader));
+
+...which led me to [this](http://stackoverflow.com/questions/22313167/this-operation-requires-iis-integrated-pipeline-mode) SO question.
 
 ## Establishing an HTTP Server and Client
 
